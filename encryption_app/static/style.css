@@ -1,0 +1,36 @@
+body {
+    background: #121212;
+    font-family: Arial;
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.box {
+    background: #1f1f1f;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+}
+
+input,
+select,
+button,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+button {
+    background: #00b894;
+    color: white;
+    cursor: pointer;
+}
+
+textarea {
+    height: 120px;
+}
